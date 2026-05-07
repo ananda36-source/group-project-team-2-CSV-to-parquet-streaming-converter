@@ -20,7 +20,7 @@ use std::sync::{Arc, Mutex};
 #[derive(Parser, Debug)]
 #[command(name = "csv2parquet")]
 struct Args {
-    #[arg(short, long)]
+    #[arg(short = 'f', long)]
     input: PathBuf,
 
     #[arg(short, long)]
